@@ -1,0 +1,36 @@
+### Listar todos os cursos
+GET http://localhost:8080/cursos
+Authorization: Bearer {{token}}
+
+### Buscar curso por ID
+GET http://localhost:8080/cursos/1
+Authorization: Bearer {{token}}
+
+### Cadastrar novo curso
+POST http://localhost:8080/cursos
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "nome": "Java Básico",
+  "descricao": "Curso introdutório de programação Java",
+  "cargaHoraria": 40,
+  "status": "ATIVO"
+}
+
+### Atualizar curso
+PUT http://localhost:8080/cursos/1
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "nome": "Java Avançado",
+  "descricao": "Curso avançado de programação Java",
+  "cargaHoraria": 60,
+  "status": "ATIVO"
+}
+
+### Deletar curso
+DELETE http://localhost:8080/cursos/1
+Authorization: Bearer {{token}}
+

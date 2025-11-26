@@ -1,0 +1,36 @@
+### Listar todas as matrículas
+GET http://localhost:8080/matriculas
+Authorization: Bearer {{token}}
+
+### Buscar matrícula por ID
+GET http://localhost:8080/matriculas/1
+Authorization: Bearer {{token}}
+
+### Cadastrar nova matrícula
+POST http://localhost:8080/matriculas
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "alunoId": 1,
+  "cursoId": 1,
+  "dataMatricula": "2025-01-20",
+  "status": "ATIVA"
+}
+
+### Atualizar matrícula
+PUT http://localhost:8080/matriculas/1
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "alunoId": 1,
+  "cursoId": 1,
+  "dataMatricula": "2025-01-20",
+  "status": "CONCLUIDA"
+}
+
+### Deletar matrícula
+DELETE http://localhost:8080/matriculas/1
+Authorization: Bearer {{token}}
+
